@@ -23,7 +23,7 @@ require("conform").setup {
         typescript = { "prettier" },
         css = { "prettier_css" },
         json = { "prettier" },
-        cmake = { "cmake_format" },
+        cmake = { "gersemi" },
         -- tex = { "tex_fmt" },
         sh = { "shfmt" },
         bash = { "shfmt" },
@@ -37,7 +37,7 @@ require("conform").setup {
             prepend_args = { "--parser", "css" },
         },
         cmake_format = {
-            command = "cmake-format",
+            command = "gersemi",
         },
         shfmt = {
             prepend_args = { "-s", "-i", "4" },
